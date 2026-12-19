@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="./favicon.ico" />
+    <!-- Preload is necessary because we show these images when we disconnect from the server,
+    but at that point we cannot load these images from the server -->
+    <link rel="preload" href="./assets/gradient-yHQUC_QB.png" as="image" />
+    <link rel="preload" href="./assets/noise-60BoTA8O.png" as="image" />
+    <!-- Preload the fonts -->
+    <link rel="preload" href="./assets/Lora-VariableFont_wght-CZceb_kH.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="./assets/PTSans-Regular-Bam3NpBI.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="./assets/PTSans-Bold-C_DwAp7Z.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="./assets/FiraMono-Regular-CEsLFVD9.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="./assets/FiraMono-Medium-D5MAsWEG.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="./assets/FiraMono-Bold-C6PDArdf.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="a marimo app" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <script data-marimo="true">
+      function __resizeIframe(obj) {
+        const scrollbarHeight = 20; // Max between windows, mac, and linux
+
+        function setHeight() {
+          // Guard against race condition where iframe isn't ready
+          if (!obj.contentWindow?.document?.documentElement) {
+            return;
+          }
+          const element = obj.contentWindow.document.documentElement;
+          // If there is no vertical scrollbar, we don't need to resize the iframe
+          if (element.scrollHeight === element.clientHeight) {
+            return;
+          }
+
+          // Create a new height that includes the scrollbar height if it's visible
+          const hasHorizontalScrollbar = element.scrollWidth > element.clientWidth;
+          const newHeight = element.scrollHeight + (hasHorizontalScrollbar ? scrollbarHeight : 0);
+
+          // Only update the height if it's different from the current height
+          if (obj.style.height !== `${newHeight}px`) {
+            obj.style.height = `${newHeight}px`;
+          }
+        }
+
+        // Resize the iframe to the height of the content and bottom scrollbar height
+        setHeight();
+
+        // Resize the iframe when the content changes
+        const resizeObserver = new ResizeObserver((_entries) => {
+          setHeight();
+        });
+        // Only observe if iframe content is ready
+        if (obj.contentWindow?.document?.body) {
+          resizeObserver.observe(obj.contentWindow.document.body);
+        }
+      }
+    </script>
+    <marimo-filename hidden>notebook.py</marimo-filename>
+    <!-- TODO(Trevor): Legacy, required by VS Code plugin. Remove when plugin is updated (see marimo/server/_templates/template.py) -->
+    <marimo-version data-version="{{ version }}" hidden></marimo-version>
+    <marimo-user-config data-config="{{ user_config }}" hidden></marimo-user-config>
+    <marimo-server-token data-token="{{ server_token }}" hidden></marimo-server-token>
+    <!-- /TODO -->
+    <title>stock interactive</title>
+    <script type="module" crossorigin src="./assets/index-DCq7udug.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BFv3hW2s.js">
+    <link rel="modulepreload" crossorigin href="./assets/chunk-LvLJmgfZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-Bj1aDYRI.js">
+    <link rel="modulepreload" crossorigin href="./assets/compiler-runtime-B3qBwwSJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/jsx-runtime-BqBOg78p.js">
+    <link rel="modulepreload" crossorigin href="./assets/useEventListener-BR0C1MaI.js">
+    <link rel="modulepreload" crossorigin href="./assets/defaultLocale-D_rSvXvJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/precisionRound-BMPhtTJQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/defaultLocale-C92Rrpmf.js">
+    <link rel="modulepreload" crossorigin href="./assets/vega-loader.browser-CRZ52CKf.js">
+    <link rel="modulepreload" crossorigin href="./assets/utils-DVodi8oQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/clsx-Dz_KRrWq.js">
+    <link rel="modulepreload" crossorigin href="./assets/cn-DCUzRj2J.js">
+    <link rel="modulepreload" crossorigin href="./assets/badge-IqsYSyWB.js">
+    <link rel="modulepreload" crossorigin href="./assets/button-D9nb17Rw.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-dom-CSu739Rf.js">
+    <link rel="modulepreload" crossorigin href="./assets/fullscreen-BDxedMYP.js">
+    <link rel="modulepreload" crossorigin href="./assets/menu-items-CwUpDHG7.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-BoOh2kN5.js">
+    <link rel="modulepreload" crossorigin href="./assets/createLucideIcon-D5guW7EU.js">
+    <link rel="modulepreload" crossorigin href="./assets/check-BH35Ndha.js">
+    <link rel="modulepreload" crossorigin href="./assets/x-C-6liIBr.js">
+    <link rel="modulepreload" crossorigin href="./assets/select-5i7URBEn.js">
+    <link rel="modulepreload" crossorigin href="./assets/tooltip-Gcwqb_SK.js">
+    <link rel="modulepreload" crossorigin href="./assets/use-toast-PYIpV284.js">
+    <link rel="modulepreload" crossorigin href="./assets/useEvent-D91BmmQi.js">
+    <link rel="modulepreload" crossorigin href="./assets/invariant-BUdrueMv.js">
+    <link rel="modulepreload" crossorigin href="./assets/isObject-DvLSfCY5.js">
+    <link rel="modulepreload" crossorigin href="./assets/_baseFor-DKD1r8uL.js">
+    <link rel="modulepreload" crossorigin href="./assets/merge-_9WLTEyt.js">
+    <link rel="modulepreload" crossorigin href="./assets/zod-H_cgTO0M.js">
+    <link rel="modulepreload" crossorigin href="./assets/utils-DIGrmLDO.js">
+    <link rel="modulepreload" crossorigin href="./assets/Deferred-Bk0r4KDZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/uuid-CCkGk34L.js">
+    <link rel="modulepreload" crossorigin href="./assets/DeferredRequestRegistry-C2V-hXrK.js">
+    <link rel="modulepreload" crossorigin href="./assets/constants-DMpttj8Q.js">
+    <link rel="modulepreload" crossorigin href="./assets/session-DdhIEena.js">
+    <link rel="modulepreload" crossorigin href="./assets/config-Calf6e81.js">
+    <link rel="modulepreload" crossorigin href="./assets/requests-DIwGYs0l.js">
+    <link rel="modulepreload" crossorigin href="./assets/useLifecycle-DieWOfXE.js">
+    <link rel="modulepreload" crossorigin href="./assets/useNonce-DfoVjkkH.js">
+    <link rel="modulepreload" crossorigin href="./assets/useTheme-AmxLvSQ5.js">
+    <link rel="modulepreload" crossorigin href="./assets/arrays-DYDL-3-i.js">
+    <link rel="modulepreload" crossorigin href="./assets/strings-md4mFbOQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/once-DRroIaBz.js">
+    <link rel="modulepreload" crossorigin href="./assets/capabilities-C_FLIcjP.js">
+    <link rel="modulepreload" crossorigin href="./assets/createReducer-1ePoj7v6.js">
+    <link rel="modulepreload" crossorigin href="./assets/paths-DsQUzvvb.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-BrR4M-k3.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-HlsDto3K.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-CHcznzB-.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-idZNafp8.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-DfWgLTCQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-G3xLh7ZX.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-BwejP-9J.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-Dg3CCt0r.js">
+    <link rel="modulepreload" crossorigin href="./assets/dist-C9ZB41s2.js">
+    <link rel="modulepreload" crossorigin href="./assets/stex--zUcZkER.js">
+    <link rel="modulepreload" crossorigin href="./assets/toDate-B5A0DFEz.js">
+    <link rel="modulepreload" crossorigin href="./assets/purify.es-Cg0r2qW-.js">
+    <link rel="modulepreload" crossorigin href="./assets/cjs-BRGiG41H.js">
+    <link rel="modulepreload" crossorigin href="./assets/isSymbol-BT6B8Bon.js">
+    <link rel="modulepreload" crossorigin href="./assets/now-CsYTPAhW.js">
+    <link rel="modulepreload" crossorigin href="./assets/debounce-DhnxH9Rh.js">
+    <link rel="modulepreload" crossorigin href="./assets/database-zap-kIkTfzTX.js">
+    <link rel="modulepreload" crossorigin href="./assets/main-B0OX4z33.js">
+    <link rel="modulepreload" crossorigin href="./assets/cells-BA9ZN5Xy.js">
+    <link rel="modulepreload" crossorigin href="./assets/ErrorBoundary-DzYV_VeY.js">
+    <link rel="modulepreload" crossorigin href="./assets/kbd-DSY6_TYl.js">
+    <link rel="modulepreload" crossorigin href="./assets/useInstallPackage-BHZ1EjqC.js">
+    <link rel="modulepreload" crossorigin href="./assets/alert-dialog-BGBdrcqJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/dialog-CqE8CV1Y.js">
+    <link rel="modulepreload" crossorigin href="./assets/useDebounce-BxKDvvzN.js">
+    <link rel="modulepreload" crossorigin href="./assets/numbers-epUg4eUW.js">
+    <link rel="modulepreload" crossorigin href="./assets/SSRProvider-1sSrgJwI.js">
+    <link rel="modulepreload" crossorigin href="./assets/context-BrNoqz7t.js">
+    <link rel="modulepreload" crossorigin href="./assets/useNumberFormatter-D_mZTdYK.js">
+    <link rel="modulepreload" crossorigin href="./assets/usePress-Cj1lHaxt.js">
+    <link rel="modulepreload" crossorigin href="./assets/input-2egRGOhT.js">
+    <link rel="modulepreload" crossorigin href="./assets/ImperativeModal-CAFE3UV7.js">
+    <link rel="modulepreload" crossorigin href="./assets/cell-link-owqfXuA4.js">
+    <link rel="modulepreload" crossorigin href="./assets/multi-map-rafH3cg3.js">
+    <link rel="modulepreload" crossorigin href="./assets/alert-DD-RU0QZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/chevron-right-CG5QYXYk.js">
+    <link rel="modulepreload" crossorigin href="./assets/dropdown-menu-D1A3cFC8.js">
+    <link rel="modulepreload" crossorigin href="./assets/links-D-VMsA11.js">
+    <link rel="modulepreload" crossorigin href="./assets/useRunCells-cIxqHRwZ.js">
+    <link rel="modulepreload" crossorigin href="./assets/copy-BnK_ki61.js">
+    <link rel="modulepreload" crossorigin href="./assets/copy-BwrPA9zQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/copy-icon-D189KR4Z.js">
+    <link rel="modulepreload" crossorigin href="./assets/RenderHTML-aOmkRy0R.js">
+    <link rel="modulepreload" crossorigin href="./assets/datasource-BZ77nRPA.js">
+    <link rel="modulepreload" crossorigin href="./assets/state-SzKMGrBW.js">
+    <link rel="modulepreload" crossorigin href="./assets/sparkles-BRTQ46qC.js">
+    <link rel="modulepreload" crossorigin href="./assets/MarimoErrorOutput-CUkxKVSp.js">
+    <link rel="modulepreload" crossorigin href="./assets/spinner-jEqwgi_c.js">
+    <link rel="modulepreload" crossorigin href="./assets/html-to-image-BOWUS6J2.js">
+    <link rel="modulepreload" crossorigin href="./assets/focus-BRfyPUhi.js">
+    <link rel="modulepreload" crossorigin href="./assets/useAsyncData-BRNkjHs1.js">
+    <link rel="modulepreload" crossorigin href="./assets/LazyAnyLanguageCodeMirror-BYkSpfWg.js">
+    <link rel="modulepreload" crossorigin href="./assets/micromark-factory-space-8Uk-uN5W.js">
+    <link rel="modulepreload" crossorigin href="./assets/chunk-5FQGJX7Z-wbiBygI_.js">
+    <link rel="modulepreload" crossorigin href="./assets/markdown-renderer-3M2UXZOE.js">
+    <link rel="modulepreload" crossorigin href="./assets/command-DQS2IzwJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/popover-UExmgBsf.js">
+    <link rel="modulepreload" crossorigin href="./assets/errors-DVkmLSXX.js">
+    <link rel="modulepreload" crossorigin href="./assets/download-rCRPD7IF.js">
+    <link rel="modulepreload" crossorigin href="./assets/table-CZ3rujd6.js">
+    <link rel="modulepreload" crossorigin href="./assets/useIframeCapabilities-Bqipv_jK.js">
+    <link rel="modulepreload" crossorigin href="./assets/error-banner-BxlXxssi.js">
+    <link rel="modulepreload" crossorigin href="./assets/formats-CQbVJYLi.js">
+    <link rel="modulepreload" crossorigin href="./assets/en-US-B8TXLgVt.js">
+    <link rel="modulepreload" crossorigin href="./assets/isValid-KoNx_uxe.js">
+    <link rel="modulepreload" crossorigin href="./assets/dates-CtmdgiVR.js">
+    <link rel="modulepreload" crossorigin href="./assets/maps-C48Oksn0.js">
+    <link rel="modulepreload" crossorigin href="./assets/extends-q1GgI0Ag.js">
+    <link rel="modulepreload" crossorigin href="./assets/emotion-is-prop-valid.esm-UWgehH47.js">
+    <link rel="modulepreload" crossorigin href="./assets/useDateFormatter-_XK-fjTQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-icons.esm-B8rtE4cC.js">
+    <link rel="modulepreload" crossorigin href="./assets/table-6NxtGaCm.js">
+    <link rel="modulepreload" crossorigin href="./assets/ellipsis-KAhMaCIV.js">
+    <link rel="modulepreload" crossorigin href="./assets/message-circle-QFYtD-Lc.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-resizable-panels.browser.esm-xQHRvEag.js">
+    <link rel="modulepreload" crossorigin href="./assets/JsonOutput-sWUD3O5F.js">
+    <link rel="modulepreload" crossorigin href="./assets/chart-no-axes-column-nqk474t8.js">
+    <link rel="modulepreload" crossorigin href="./assets/square-function-DN3RwIjj.js">
+    <link rel="modulepreload" crossorigin href="./assets/spec-6oUobewY.js">
+    <link rel="modulepreload" crossorigin href="./assets/ellipsis-vertical-CkwWkOQL.js">
+    <link rel="modulepreload" crossorigin href="./assets/refresh-cw-BmiNHssk.js">
+    <link rel="modulepreload" crossorigin href="./assets/components-eaRIBPb2.js">
+    <link rel="modulepreload" crossorigin href="./assets/column-preview-BbSZl4gC.js">
+    <link rel="modulepreload" crossorigin href="./assets/icons-C66kZH_4.js">
+    <link rel="modulepreload" crossorigin href="./assets/floating-outline-DzcyDJwQ.js">
+    <link rel="modulepreload" crossorigin href="./assets/useAddCell-xtQoaf-X.js">
+    <link rel="modulepreload" crossorigin href="./assets/objectWithoutPropertiesLoose-BQlZis3f.js">
+    <link rel="modulepreload" crossorigin href="./assets/esm-CcSYdGmP.js">
+    <link rel="modulepreload" crossorigin href="./assets/eye-off-n1Li95bE.js">
+    <link rel="modulepreload" crossorigin href="./assets/plus-BueqiM86.js">
+    <link rel="modulepreload" crossorigin href="./assets/readonly-python-code-BBLUUIbP.js">
+    <link rel="modulepreload" crossorigin href="./assets/file-headphone-BrQspHac.js">
+    <link rel="modulepreload" crossorigin href="./assets/file-BrdxGLRX.js">
+    <link rel="modulepreload" crossorigin href="./assets/image-HpSc22eh.js">
+    <link rel="modulepreload" crossorigin href="./assets/file-icons-CSF7UWQn.js">
+    <link rel="modulepreload" crossorigin href="./assets/switch-CqJGGLBT.js">
+    <link rel="modulepreload" crossorigin href="./assets/events-CWUex2qo.js">
+    <link rel="modulepreload" crossorigin href="./assets/globals-DY_dRKpv.js">
+    <link rel="modulepreload" crossorigin href="./assets/share-CJEPnWjm.js">
+    <link rel="modulepreload" crossorigin href="./assets/blob-CpeNXBj-.js">
+    <link rel="modulepreload" crossorigin href="./assets/memoize-Tp7rARFe.js">
+    <link rel="modulepreload" crossorigin href="./assets/get-C-qh_et5.js">
+    <link rel="modulepreload" crossorigin href="./assets/_baseSet-CxV9N1bc.js">
+    <link rel="modulepreload" crossorigin href="./assets/state-BFFSWzNE.js">
+    <link rel="modulepreload" crossorigin href="./assets/label-DTR8T0AE.js">
+    <link rel="modulepreload" crossorigin href="./assets/textarea-D2liylO5.js">
+    <link rel="modulepreload" crossorigin href="./assets/refresh-ccw-BuMhEaS9.js">
+    <link rel="modulepreload" crossorigin href="./assets/trash-2-C5AzNaHr.js">
+    <link rel="modulepreload" crossorigin href="./assets/form-BUVFJb5I.js">
+    <link rel="modulepreload" crossorigin href="./assets/renderShortcut-B-72v1dC.js">
+    <link rel="modulepreload" crossorigin href="./assets/field-Dpiu3eud.js">
+    <link rel="modulepreload" crossorigin href="./assets/RSPContexts-CrATdGvz.js">
+    <link rel="modulepreload" crossorigin href="./assets/useBoolean-D2Wc5G49.js">
+    <link rel="modulepreload" crossorigin href="./assets/useDeepCompareMemoize-pHFuC8FJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/types-Bpx1EWqM.js">
+    <link rel="modulepreload" crossorigin href="./assets/fileToBase64-Bzn96tYq.js">
+    <link rel="modulepreload" crossorigin href="./assets/prop-types-D9vVr8W2.js">
+    <link rel="modulepreload" crossorigin href="./assets/es-CjWf0wU3.js">
+    <link rel="modulepreload" crossorigin href="./assets/hasIn-DiS_ryrS.js">
+    <link rel="modulepreload" crossorigin href="./assets/flatten-Dl4V1ub3.js">
+    <link rel="modulepreload" crossorigin href="./assets/pick-DqWUNly1.js">
+    <link rel="modulepreload" crossorigin href="./assets/code-xml-CZN6vNxu.js">
+    <link rel="modulepreload" crossorigin href="./assets/square-k2WwJdZy.js">
+    <link rel="modulepreload" crossorigin href="./assets/triangle-alert-CBEvAwaa.js">
+    <link rel="modulepreload" crossorigin href="./assets/bundle.esm-sq57iaa5.js">
+    <link rel="stylesheet" crossorigin href="./assets/cells-jmgGt1lS.css">
+    <link rel="stylesheet" crossorigin href="./assets/markdown-renderer-DdDKmWlR.css">
+    <link rel="stylesheet" crossorigin href="./assets/JsonOutput-B7vuddcd.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BuOIqA8d.css">
+  <marimo-wasm hidden=""></marimo-wasm>
+    <script>
+        if (window.location.protocol === 'file:') {
+            alert('Warning: This file must be served by an HTTP server to function correctly.');
+        }
+    </script>
+    
+    <style>
+        #save-button {
+            display: none !important;
+        }
+        #filename-input {
+            display: none !important;
+        }
+    </style>
+    <marimo-code hidden="">import%20marimo%0A%0A__generated_with%20%3D%20%220.23.2%22%0Aapp%20%3D%20marimo.App(width%3D%22full%22)%0A%0A%0A%40app.cell%0Adef%20_()%3A%0A%20%20%20%20import%20marimo%20as%20mo%0A%0A%20%20%20%20return%20(mo%2C)%0A%0A%0A%40app.cell%0Adef%20_(mo)%3A%0A%20%20%20%20STOCK_SYMBOLS%20%3D%20%5B%0A%20%20%20%20%20%20%20%20'ADANIPOWER'%2C%20'BHARTIARTL'%2C%20'BSOFT'%2C%20'DEEPAKFERT'%2C%20'DLF'%2C%20'GOKULAGRO'%2C%20'GOLDBEES'%2C%20'HAL'%2C%20'HDFCBANK'%2C%20'HDFCSML250'%2C%20'ICICIBANK'%2C%20'INDIGO'%2C%20'INDIGOPNTS'%2C%20'INFY'%2C%20'IRCTC'%2C%20'ITBEES'%2C%20'ITC'%2C%20'JSWSTEEL'%2C%20'JUBLFOOD'%2C%20'JUNIORBEES'%2C%20'LIQUIDCASE'%2C%20'MARUTI'%2C%20'MID150BEES'%2C%20'MON100'%2C%20'NH'%2C%20'NIFTYBEES'%2C%20'PAGEIND'%2C%20'RBA'%2C%20'SILVERBEES'%2C%20'TANLA'%2C%20'TCS'%2C%20'TMPV'%2C%20'VEDL'%2C%20'WAAREEENER'%0A%20%20%20%20%5D%0A%20%20%20%20symbol%20%3D%20mo.ui.dropdown(%0A%20%20%20%20%20%20%20%20STOCK_SYMBOLS%2C%0A%20%20%20%20%20%20%20%20value%20%3D%20STOCK_SYMBOLS%5B0%5D%2C%0A%20%20%20%20%20%20%20%20label%20%3D%20%22Select%20symbol%22%0A%20%20%20%20)%0A%20%20%20%20symbol%0A%20%20%20%20return%20(symbol%2C)%0A%0A%0A%40app.cell%0Adef%20_(mo%2C%20symbol)%3A%0A%20%20%20%20mo.md(f%22%22%22%0A%20%20%20%20%23%20%7Bsymbol.value%7D%0A%20%20%20%20%22%22%22)%0A%20%20%20%20return%0A%0A%0A%40app.cell%0Adef%20_(mo%2C%20symbol)%3A%0A%20%20%20%20mo.image(src%20%3D%20f%22..%2Fimages%2F%7Bsymbol.value%7D%2F%7Bsymbol.value%7D_Max_Period_of_No_Return.png%22)%0A%20%20%20%20return%0A%0A%0A%40app.cell%0Adef%20_(mo%2C%20symbol)%3A%0A%20%20%20%20mo.image(src%20%3D%20f%22..%2Fimages%2F%7Bsymbol.value%7D%2F%7Bsymbol.value%7D_Volume_by_VWAP.png%22)%0A%20%20%20%20return%0A%0A%0A%40app.cell%0Adef%20_()%3A%0A%20%20%20%20%23%20marimo%20export%20html-wasm%20stock_interactive.py%20-o%20.%20--mode%20run%0A%20%20%20%20return%0A%0A%0Aif%20__name__%20%3D%3D%20%22__main__%22%3A%0A%20%20%20%20app.run()%0A</marimo-code></head>
+  <body>
+    <div id="root"></div>
+    <!-- This is a portal for the data editor to render in -->
+    <div id="portal" data-testid="glide-portal" style="position: fixed; left: 0; top: 0; z-index: 9999"></div>
+    <script data-marimo="true">
+      window.__MARIMO_MOUNT_CONFIG__ = {
+            "filename": "notebook.py",
+            "cwd": "",
+            "lspWorkspace": null,
+            "mode": "read",
+            "version": "0.23.2",
+            "serverToken": "unused",
+            "config": {"ai": {"custom_providers": {}, "models": {"custom_models": [], "displayed_models": []}}, "completion": {"activate_on_typing": true, "copilot": false, "signature_hint_on_typing": false}, "diagnostics": {"sql_linter": true}, "display": {"cell_output": "below", "code_editor_font_size": 14, "dataframes": "rich", "default_table_max_columns": 50, "default_table_page_size": 10, "default_width": "medium", "reference_highlighting": false, "theme": "dark"}, "formatting": {"line_length": 79}, "keymap": {"overrides": {}, "preset": "default"}, "language_servers": {"pylsp": {"enable_flake8": false, "enable_mypy": true, "enable_pydocstyle": false, "enable_pyflakes": false, "enable_pylint": false, "enable_ruff": true, "enabled": false}}, "mcp": {"mcpServers": {}, "presets": []}, "package_management": {"manager": "pip"}, "runtime": {"auto_instantiate": false, "auto_reload": "off", "default_csv_encoding": "utf-8", "default_sql_output": "auto", "on_cell_change": "autorun", "output_max_bytes": 8000000, "reactive_tests": true, "show_tracebacks": false, "std_stream_max_bytes": 1000000, "watcher_on_save": "lazy"}, "save": {"autosave": "off", "autosave_delay": 1000, "format_on_save": false}, "server": {"browser": "default", "follow_symlink": false}, "snippets": {"custom_paths": [], "include_default_snippets": true}},
+            "configOverrides": {},
+            "appConfig": {"sql_output": "auto", "width": "full"},
+            "view": {"showAppCode": false},
+            "notebook": null,
+            "session": null,
+            "runtimeConfig": null,
+        };
+    </script>
+  </body>
+</html>

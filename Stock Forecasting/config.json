@@ -1,0 +1,7 @@
+{
+    "nse_data_dir": "../data/NSE",
+    "company_data_dir": "../data/CompanyData",
+    "index_template": "templates/index_template.html",
+    "stock_report_template": "templates/stock_report_template.html",
+    "index_path": ".."
+}

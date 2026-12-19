@@ -1,0 +1,86 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.18.0"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "8a01142a0fd3a894bbea166c41e61fcf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "f52deb66641a52f07077ec652d436542",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='MJUe-0' random-id='0bdacbd0-53d1-63b3-525f-fe8060294e9e'><marimo-dropdown data-initial-value='[&quot;ADANIPOWER&quot;]' data-label='&quot;&lt;span class=&#92;&quot;markdown prose dark:prose-invert contents&#92;&quot;&gt;&lt;span class=&#92;&quot;paragraph&#92;&quot;&gt;Select symbol&lt;/span&gt;&lt;/span&gt;&quot;' data-options='[&quot;ADANIPOWER&quot;,&quot;BHARTIARTL&quot;,&quot;BSOFT&quot;,&quot;DEEPAKFERT&quot;,&quot;DLF&quot;,&quot;GOKULAGRO&quot;,&quot;GOLDBEES&quot;,&quot;HAL&quot;,&quot;HDFCBANK&quot;,&quot;HDFCSML250&quot;,&quot;ICICIBANK&quot;,&quot;INDIGO&quot;,&quot;INDIGOPNTS&quot;,&quot;INFY&quot;,&quot;ITBEES&quot;,&quot;ITC&quot;,&quot;JSWSTEEL&quot;,&quot;JUBLFOOD&quot;,&quot;JUNIORBEES&quot;,&quot;LIQUIDCASE&quot;,&quot;MARUTI&quot;,&quot;MID150BEES&quot;,&quot;MON100&quot;,&quot;NH&quot;,&quot;NIFTYBEES&quot;,&quot;PAGEIND&quot;,&quot;RBA&quot;,&quot;SILVERBEES&quot;,&quot;TANLA&quot;,&quot;TCS&quot;,&quot;TMPV&quot;,&quot;VEDL&quot;,&quot;WAAREEENER&quot;]' data-allow-select-none='false' data-searchable='false' data-full-width='false'></marimo-dropdown></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "4001d175e8fd8cf8736bf0677d4b952f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"adanipower\">ADANIPOWER</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "facd2e2b397aee41211678c8093e8fb1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<img src='./@file/66078-6568-hj152XrI.png' />"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "ce0be372e418935c9deebaa737e8d9f9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<img src='./@file/27364-6568-1dQTfb99.png' />"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "b2ee72008a79ca50fc31a692ccf79001",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+	"name": "Financial Modelling",
+	"dockerComposeFile": ["../docker-compose.yml"],
+	"service": "finance-modelling",
+	"workspaceFolder": "/src",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "marimo-team.vscode-marimo"
+            ]
+        }
+    }
+}

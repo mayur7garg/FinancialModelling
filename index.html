@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Financial Modelling</title>
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+    <link rel="stylesheet" href="web/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+    <h1 class="p-2 text-center">Financial Modelling</h1>
+    <h3 class="px-2 text-center">All symbols</h3>
+    <div class="table-responsive-lg px-2">
+        <input type="text" class="form-control" id="symbolSearch" onkeyup="filterSymbols()"
+            placeholder="Search for symbols..">
+        <table class="table table-hover" id="symbolTable">
+            <caption>List of symbols</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Symbol</th>
+                    <th scope="col">Start Date</th>
+                    <th scope="col">End Date</th>
+                    <th scope="col">Num Records</th>
+                    <th scope="col">Last Close Price</th>
+                    <th scope="col">Streak</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+    <th scope="row">#1</th>
+    <td><a href="web/pages/ADANIPOWER.html">ADANIPOWER</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1525</td>
+    <td>190.12 <span class="color-red metric">(-0.73%)</span></td>
+    <td><span class="color-red metric">3 (-1.18%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#2</th>
+    <td><a href="web/pages/BHARTIARTL.html">BHARTIARTL</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>2002.4 <span class="color-red metric">(-1.75%)</span></td>
+    <td><span class="color-red metric">1 (-1.75%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#3</th>
+    <td><a href="web/pages/BSOFT.html">BSOFT</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>268.3 <span class="color-red metric">(-0.78%)</span></td>
+    <td><span class="color-red metric">7 (-13.66%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#4</th>
+    <td><a href="web/pages/CGPOWER.html">CGPOWER</a></td>
+    <td>February 13, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1551</td>
+    <td>802.0 <span class="color-red metric">(-1.47%)</span></td>
+    <td><span class="color-red metric">1 (-1.47%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#5</th>
+    <td><a href="web/pages/COCHINSHIP.html">COCHINSHIP</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1667</td>
+    <td>1094.5 <span class="color-red metric">(-0.05%)</span></td>
+    <td><span class="color-red metric">1 (-0.05%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#6</th>
+    <td><a href="web/pages/DEEPAKFERT.html">DEEPAKFERT</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1668</td>
+    <td>1420.7 <span class="color-green metric">(0.94%)</span></td>
+    <td><span class="color-green metric">2 (1.51%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#7</th>
+    <td><a href="web/pages/DLF.html">DLF</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>793.0 <span class="color-red metric">(-1.74%)</span></td>
+    <td><span class="color-red metric">1 (-1.74%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#8</th>
+    <td><a href="web/pages/ETERNAL.html">ETERNAL</a></td>
+    <td>July 23, 2021</td>
+    <td>December 18, 2026</td>
+    <td>1342</td>
+    <td>410.25 <span class="color-red metric">(-0.51%)</span></td>
+    <td><span class="color-red metric">1 (-0.51%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#9</th>
+    <td><a href="web/pages/FRACTAL.html">FRACTAL</a></td>
+    <td>February 16, 2026</td>
+    <td>December 18, 2026</td>
+    <td>208</td>
+    <td>859.5 <span class="color-green metric">(2.21%)</span></td>
+    <td><span class="color-green metric">1 (2.21%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#10</th>
+    <td><a href="web/pages/GOKULAGRO.html">GOKULAGRO</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1647</td>
+    <td>188.05 <span class="color-green metric">(0.43%)</span></td>
+    <td><span class="color-green metric">1 (0.43%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#11</th>
+    <td><a href="web/pages/GOLDBEES.html">GOLDBEES</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>102.39 <span class="color-red metric">(-0.63%)</span></td>
+    <td><span class="color-red metric">1 (-0.63%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#12</th>
+    <td><a href="web/pages/GROWWRLTY.html">GROWWRLTY</a></td>
+    <td>October 09, 2025</td>
+    <td>December 18, 2026</td>
+    <td>296</td>
+    <td>10.46 <span class="color-red metric">(-1.32%)</span></td>
+    <td><span class="color-red metric">1 (-1.32%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#13</th>
+    <td><a href="web/pages/HAL.html">HAL</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>5561.5 <span class="color-green metric">(2.50%)</span></td>
+    <td><span class="color-green metric">1 (2.50%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#14</th>
+    <td><a href="web/pages/HDFCBANK.html">HDFCBANK</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>876.45 <span class="color-red metric">(-0.12%)</span></td>
+    <td><span class="color-red metric">2 (-0.29%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#15</th>
+    <td><a href="web/pages/HDFCSML250.html">HDFCSML250</a></td>
+    <td>February 21, 2023</td>
+    <td>December 18, 2026</td>
+    <td>948</td>
+    <td>182.52 <span class="color-green metric">(0.34%)</span></td>
+    <td><span class="color-green metric">2 (1.18%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#16</th>
+    <td><a href="web/pages/ICICIBANK.html">ICICIBANK</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>1636.3 <span class="color-red metric">(-1.40%)</span></td>
+    <td><span class="color-red metric">1 (-1.40%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#17</th>
+    <td><a href="web/pages/INDIGO.html">INDIGO</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>5582.0 <span class="color-red metric">(-2.24%)</span></td>
+    <td><span class="color-red metric">2 (-3.76%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#18</th>
+    <td><a href="web/pages/INDIGOPNTS.html">INDIGOPNTS</a></td>
+    <td>February 02, 2021</td>
+    <td>December 18, 2026</td>
+    <td>1458</td>
+    <td>1090.1 <span class="color-red metric">(-0.51%)</span></td>
+    <td><span class="color-red metric">1 (-0.51%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#19</th>
+    <td><a href="web/pages/INFY.html">INFY</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>1098.9 <span class="color-green metric">(0.34%)</span></td>
+    <td><span class="color-green metric">1 (0.34%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#20</th>
+    <td><a href="web/pages/IRCTC.html">IRCTC</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>437.85 <span class="color-green metric">(0.31%)</span></td>
+    <td><span class="color-green metric">1 (0.31%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#21</th>
+    <td><a href="web/pages/ITBEES.html">ITBEES</a></td>
+    <td>July 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1608</td>
+    <td>36.33 <span class="color-green metric">(0.72%)</span></td>
+    <td><span class="color-green metric">1 (0.72%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#22</th>
+    <td><a href="web/pages/ITC.html">ITC</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>305.0 <span class="color-green metric">(0.20%)</span></td>
+    <td><span class="color-green metric">2 (2.11%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#23</th>
+    <td><a href="web/pages/JSWSTEEL.html">JSWSTEEL</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>1325.4 <span class="color-green metric">(0.99%)</span></td>
+    <td><span class="color-green metric">1 (0.99%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#24</th>
+    <td><a href="web/pages/JUBLFOOD.html">JUBLFOOD</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>429.4 <span class="color-green metric">(0.56%)</span></td>
+    <td><span class="color-green metric">2 (2.00%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#25</th>
+    <td><a href="web/pages/JUNIORBEES.html">JUNIORBEES</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>790.74 <span class="color-green metric">(0.41%)</span></td>
+    <td><span class="color-green metric">1 (0.41%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#26</th>
+    <td><a href="web/pages/LIQUIDCASE.html">LIQUIDCASE</a></td>
+    <td>January 24, 2024</td>
+    <td>December 18, 2026</td>
+    <td>720</td>
+    <td>117.53 <span class="color-green metric">(0.05%)</span></td>
+    <td><span class="color-green metric">317 (6.54%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#27</th>
+    <td><a href="web/pages/MARUTI.html">MARUTI</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>13576.0 <span class="color-green metric">(0.51%)</span></td>
+    <td><span class="color-green metric">1 (0.51%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#28</th>
+    <td><a href="web/pages/MID150BEES.html">MID150BEES</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>236.64 <span class="color-green metric">(0.42%)</span></td>
+    <td><span class="color-green metric">2 (0.59%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#29</th>
+    <td><a href="web/pages/MON100.html">MON100</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>292.02 <span class="color-green metric">(0.14%)</span></td>
+    <td><span class="color-green metric">1 (0.14%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#30</th>
+    <td><a href="web/pages/NH.html">NH</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>2115.9 <span class="color-green metric">(1.89%)</span></td>
+    <td><span class="color-green metric">2 (2.88%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#31</th>
+    <td><a href="web/pages/NIFTYBEES.html">NIFTYBEES</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>294.23 <span class="color-green metric">(0.55%)</span></td>
+    <td><span class="color-green metric">1 (0.55%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#32</th>
+    <td><a href="web/pages/PAGEIND.html">PAGEIND</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>30255.0 <span class="color-red metric">(-0.82%)</span></td>
+    <td><span class="color-red metric">4 (-4.41%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#33</th>
+    <td><a href="web/pages/RBA.html">RBA</a></td>
+    <td>December 14, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1492</td>
+    <td>93.75 <span class="color-red metric">(-1.25%)</span></td>
+    <td><span class="color-red metric">1 (-1.25%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#34</th>
+    <td><a href="web/pages/SILVERBEES.html">SILVERBEES</a></td>
+    <td>February 07, 2022</td>
+    <td>December 18, 2026</td>
+    <td>1207</td>
+    <td>140.22 <span class="color-red metric">(-1.55%)</span></td>
+    <td><span class="color-red metric">1 (-1.55%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#35</th>
+    <td><a href="web/pages/TANLA.html">TANLA</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1653</td>
+    <td>580.45 <span class="color-red metric">(-2.20%)</span></td>
+    <td><span class="color-red metric">1 (-2.20%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#36</th>
+    <td><a href="web/pages/TCS.html">TCS</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>2540.0 <span class="color-green metric">(1.80%)</span></td>
+    <td><span class="color-green metric">1 (1.80%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#37</th>
+    <td><a href="web/pages/TMPV.html">TMPV</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>257.1 <span class="color-green metric">(1.22%)</span></td>
+    <td><span class="color-green metric">1 (1.22%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#38</th>
+    <td><a href="web/pages/VEDL.html">VEDL</a></td>
+    <td>January 01, 2020</td>
+    <td>December 18, 2026</td>
+    <td>1731</td>
+    <td>230.74 <span class="color-green metric">(1.93%)</span></td>
+    <td><span class="color-green metric">1 (1.93%)</span></td>
+</tr>
+<tr>
+    <th scope="row">#39</th>
+    <td><a href="web/pages/WAAREEENER.html">WAAREEENER</a></td>
+    <td>October 28, 2024</td>
+    <td>December 18, 2026</td>
+    <td>532</td>
+    <td>2119.0 <span class="color-red metric">(-8.28%)</span></td>
+    <td><span class="color-red metric">6 (-11.12%)</span></td>
+</tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <h3 class="px-2 text-center">Top gainers</h3>
+    <div class="table-responsive-lg px-2">
+        <table class="table table-hover">
+            <caption>Stocks with highest net returns</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">5 Days</th>
+<th scope="col">50 Days</th>
+<th scope="col">1000 Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+<th scope="row">#1</th>
+<td>JUBLFOOD <span class="color-green metric">(3.47%)</span></td>
+<td>ETERNAL <span class="color-green metric">(25.08%)</span></td>
+<td>ETERNAL <span class="color-green metric">(536.54%)</span></td>
+</tr>
+<tr>
+<th scope="row">#2</th>
+<td>CGPOWER <span class="color-green metric">(2.15%)</span></td>
+<td>HDFCBANK <span class="color-green metric">(24.72%)</span></td>
+<td>COCHINSHIP <span class="color-green metric">(480.64%)</span></td>
+</tr>
+<tr>
+<th scope="row">#3</th>
+<td>HAL <span class="color-green metric">(1.40%)</span></td>
+<td>NH <span class="color-green metric">(22.79%)</span></td>
+<td>HAL <span class="color-green metric">(307.94%)</span></td>
+</tr>
+<tr>
+<th scope="row">#4</th>
+<td>JSWSTEEL <span class="color-green metric">(1.39%)</span></td>
+<td>TCS <span class="color-green metric">(22.10%)</span></td>
+<td>MON100 <span class="color-green metric">(211.75%)</span></td>
+</tr>
+<tr>
+<th scope="row">#5</th>
+<td>HDFCBANK <span class="color-green metric">(1.01%)</span></td>
+<td>DLF <span class="color-green metric">(20.88%)</span></td>
+<td>ADANIPOWER <span class="color-green metric">(202.45%)</span></td>
+</tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <h3 class="px-2 text-center">Top losers</h3>
+    <div class="table-responsive-lg px-2">
+        <table class="table table-hover">
+            <caption>Stocks with lowest net returns</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">5 Days</th>
+<th scope="col">50 Days</th>
+<th scope="col">1000 Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+<th scope="row">#1</th>
+<td>WAAREEENER <span class="color-red metric">(-10.94%)</span></td>
+<td>SILVERBEES <span class="color-red metric">(-32.92%)</span></td>
+<td>IRCTC <span class="color-red metric">(-38.96%)</span></td>
+</tr>
+<tr>
+<th scope="row">#2</th>
+<td>TANLA <span class="color-red metric">(-9.64%)</span></td>
+<td>PAGEIND <span class="color-red metric">(-19.47%)</span></td>
+<td>TMPV <span class="color-red metric">(-38.80%)</span></td>
+</tr>
+<tr>
+<th scope="row">#3</th>
+<td>INFY <span class="color-red metric">(-8.73%)</span></td>
+<td>GOLDBEES <span class="color-red metric">(-15.44%)</span></td>
+<td>PAGEIND <span class="color-red metric">(-34.41%)</span></td>
+</tr>
+<tr>
+<th scope="row">#4</th>
+<td>BSOFT <span class="color-red metric">(-7.34%)</span></td>
+<td>COCHINSHIP <span class="color-red metric">(-12.80%)</span></td>
+<td>INFY <span class="color-red metric">(-31.55%)</span></td>
+</tr>
+<tr>
+<th scope="row">#5</th>
+<td>GOKULAGRO <span class="color-red metric">(-5.40%)</span></td>
+<td>MON100 <span class="color-red metric">(-12.06%)</span></td>
+<td>VEDL <span class="color-red metric">(-26.26%)</span></td>
+</tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <h3 class="px-2 text-center">Top traded</h3>
+    <div class="table-responsive-lg px-2">
+        <table class="table table-hover">
+            <caption>Stocks with highest mean value traded</caption>
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">5 Days</th>
+<th scope="col">50 Days</th>
+<th scope="col">1000 Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+<th scope="row">#1</th>
+<td>HDFCBANK <span class="metric">(20.57B)</span></td>
+<td>HDFCBANK <span class="metric">(26.57B)</span></td>
+<td>HDFCBANK <span class="metric">(26.33B)</span></td>
+</tr>
+<tr>
+<th scope="row">#2</th>
+<td>ICICIBANK <span class="metric">(16.72B)</span></td>
+<td>ICICIBANK <span class="metric">(22.04B)</span></td>
+<td>ICICIBANK <span class="metric">(16.64B)</span></td>
+</tr>
+<tr>
+<th scope="row">#3</th>
+<td>BHARTIARTL <span class="metric">(12.95B)</span></td>
+<td>BHARTIARTL <span class="metric">(15.70B)</span></td>
+<td>INFY <span class="metric">(11.99B)</span></td>
+</tr>
+<tr>
+<th scope="row">#4</th>
+<td>INFY <span class="metric">(12.33B)</span></td>
+<td>INFY <span class="metric">(15.20B)</span></td>
+<td>ETERNAL <span class="metric">(10.22B)</span></td>
+</tr>
+<tr>
+<th scope="row">#5</th>
+<td>TCS <span class="metric">(9.14B)</span></td>
+<td>TCS <span class="metric">(11.35B)</span></td>
+<td>BHARTIARTL <span class="metric">(10.21B)</span></td>
+</tr>
+            </tbody>
+        </table>
+    </div>
+    <hr>
+    <h3 class="px-2 text-center">Marketwatch</h3>
+    <div class="col-lg-12 text-center">
+        <img src="./web/images/index/Marketwatch_Pcnt_Stocks_above_MA.png" class="plot_img">
+    </div>
+    <hr>
+    <div class="text-center">
+        <p><a href="https://github.com/mayur7garg/FinancialModelling">GitHub</a></p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <script src="web/js/script.js"></script>
+</body>
+
+</html>
